@@ -1,0 +1,10 @@
+numpy 
+pandas 
+ipykernel
+yfinance 
+matplotlib
+scipy 
+networkx
+seaborn
+tqdm
+scikit-learn

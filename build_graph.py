@@ -1,0 +1,189 @@
+import pandas as pd
+import numpy as np
+import networkx as nx
+import matplotlib.pyplot as plt
+from scipy.stats import pearsonr
+import os
+from tqdm import tqdm
+
+print("="*80)
+print("STOCK MARKET NETWORK CONSTRUCTION - MULTI-THRESHOLD ANALYSIS")
+print("="*80)
+
+# Read the stock data CSV file
+input_file = 'nifty200_stock_data.csv'
+df = pd.read_csv(input_file)
+
+# Convert Date column to datetime
+df['Date'] = pd.to_datetime(df['Date'])
+
+print(f"\nData Shape: {df.shape}")
+print(f"Date Range: {df['Date'].min()} to {df['Date'].max()}")
+print(f"Number of Unique Stocks: {df['Symbol'].nunique()}")
+print(f"Number of Trading Days: {df['Date'].nunique()}")
+
+# Step 1: Calculate Stock Returns
+print("\n" + "="*80)
+print("STEP 1: Calculating Stock Returns")
+print("="*80)
+
+df = df.sort_values(['Symbol', 'Date'])
+df['Return'] = df.groupby('Symbol')['Close'].transform(
+    lambda x: np.log(x) - np.log(x.shift(1))
+)
+df = df.dropna(subset=['Return'])
+
+print(f"Returns calculated for {df['Symbol'].nunique()} stocks")
+
+# Step 2: Create Return Matrix
+print("\n" + "="*80)
+print("STEP 2: Creating Return Matrix")
+print("="*80)
+
+return_matrix = df.pivot(index='Date', columns='Symbol', values='Return')
+return_matrix = return_matrix.fillna(0)
+
+print(f"Return Matrix Shape: {return_matrix.shape}")
+
+# Step 3: Calculate Correlation Matrix
+print("\n" + "="*80)
+print("STEP 3: Calculating Correlation Matrix")
+print("="*80)
+
+correlation_matrix = return_matrix.corr()
+
+print(f"Correlation Matrix Shape: {correlation_matrix.shape}")
+print(f"Correlation Range: [{correlation_matrix.min().min():.4f}, {correlation_matrix.max().max():.4f}]")
+
+# Step 4: Determine Optimal Threshold
+print("\n" + "="*80)
+print("STEP 4: Determining Optimal Threshold")
+print("="*80)
+
+def calculate_consistency(theta, corr_matrix):
+    """Calculate consistency function G_theta"""
+    n = len(corr_matrix)
+    adj_matrix = (np.abs(corr_matrix.values) >= theta).astype(int)
+    np.fill_diagonal(adj_matrix, 0)
+    
+    degree = adj_matrix.sum(axis=1)
+    corr_sum = np.abs(corr_matrix.values).sum(axis=1) - 1
+    
+    if np.std(degree) == 0 or np.std(corr_sum) == 0:
+        return 0
+    
+    consistency = np.corrcoef(degree, corr_sum)[0, 1]
+    return consistency if not np.isnan(consistency) else 0
+
+# Test different threshold values
+theta_values = np.arange(0, 1.0, 0.05)
+consistency_values = []
+
+print("Testing threshold values...")
+for theta in tqdm(theta_values, desc="Computing G(θ)"):
+    G_theta = calculate_consistency(theta, correlation_matrix)
+    consistency_values.append(G_theta)
+
+optimal_idx = np.argmax(consistency_values)
+optimal_theta = theta_values[optimal_idx]
+
+print(f"\nOptimal Threshold: θ = {optimal_theta:.2f}")
+print(f"Maximum Consistency: G(θ) = {consistency_values[optimal_idx]:.4f}")
+
+# Plot consistency function
+plt.figure(figsize=(10, 6))
+plt.plot(theta_values, consistency_values, 'b-', linewidth=2)
+plt.axvline(x=optimal_theta, color='r', linestyle='--', 
+            label=f'Optimal θ = {optimal_theta:.2f}')
+plt.xlabel('Threshold (θ)', fontsize=12)
+plt.ylabel('Consistency G(θ)', fontsize=12)
+plt.title('Consistency Function for Threshold Selection', fontsize=14, fontweight='bold')
+plt.grid(True, alpha=0.3)
+plt.legend()
+plt.tight_layout()
+plt.savefig('threshold_consistency.png', dpi=300, bbox_inches='tight')
+print("\n✓ Consistency plot saved as 'threshold_consistency.png'")
+plt.close()
+
+# Step 5: Construct Networks for Multiple Thresholds
+print("\n" + "="*80)
+print("STEP 5: Constructing Networks for Multiple Thresholds")
+print("="*80)
+
+# Define thresholds to analyze
+thresholds = [0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60]
+
+print(f"\nBuilding networks for θ = {thresholds}")
+
+# Get company info for node attributes
+company_info = df[['Symbol', 'Company_Name', 'Industry']].drop_duplicates()
+stocks = correlation_matrix.columns.tolist()
+
+for theta in tqdm(thresholds, desc="Building networks"):
+    # Create folder
+    folder_name = f"theta_{theta:.2f}"
+    os.makedirs(folder_name, exist_ok=True)
+    
+    # Create weighted adjacency matrix
+    W = np.abs(correlation_matrix.values)
+    W[W < theta] = 0
+    np.fill_diagonal(W, 0)
+    
+    # Create NetworkX graph
+    G = nx.Graph()
+    G.add_nodes_from(stocks)
+    
+    # Add edges
+    for i in range(len(stocks)):
+        for j in range(i+1, len(stocks)):
+            if W[i, j] > 0:
+                G.add_edge(stocks[i], stocks[j], weight=W[i, j])
+    
+    # Save adjacency matrix
+    adjacency_df = pd.DataFrame(W, index=stocks, columns=stocks)
+    adjacency_df.to_csv(f'{folder_name}/adjacency_matrix.csv')
+    
+    # Save edge list
+    edge_list = []
+    for u, v, data in G.edges(data=True):
+        edge_list.append({
+            'Source': u,
+            'Target': v,
+            'Weight': data['weight']
+        })
+    edge_df = pd.DataFrame(edge_list)
+    edge_df.to_csv(f'{folder_name}/edge_list.csv', index=False)
+    
+    # Save node list
+    node_list = []
+    for node in G.nodes():
+        degree = G.degree(node)
+        node_list.append({
+            'Symbol': node,
+            'Degree': degree
+        })
+    node_df = pd.DataFrame(node_list)
+    node_df = node_df.merge(company_info, on='Symbol', how='left')
+    node_df = node_df.sort_values('Degree', ascending=False)
+    node_df.to_csv(f'{folder_name}/node_list.csv', index=False)
+    
+    # Print network stats
+    print(f"\n  θ = {theta:.2f}:")
+    print(f"    Nodes: {G.number_of_nodes()}, Edges: {G.number_of_edges()}")
+    print(f"    Density: {nx.density(G):.4f}")
+    print(f"    Connected: {nx.is_connected(G)}")
+    if not nx.is_connected(G):
+        largest_cc = max(nx.connected_components(G), key=len)
+        print(f"    Largest component: {len(largest_cc)} nodes")
+
+print("\n" + "="*80)
+print("NETWORK CONSTRUCTION COMPLETE!")
+print("="*80)
+print(f"\nCreated {len(thresholds)} networks in folders:")
+for theta in thresholds:
+    print(f"  - theta_{theta:.2f}/")
+print("\nEach folder contains:")
+print("  • adjacency_matrix.csv")
+print("  • edge_list.csv")
+print("  • node_list.csv")
+print("\n" + "="*80)

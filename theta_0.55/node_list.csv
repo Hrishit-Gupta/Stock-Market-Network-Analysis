@@ -1,0 +1,201 @@
+Symbol,Degree,Company_Name,Industry
+RECLTD,46,REC Ltd.,Financial Services
+TATAPOWER,45,Tata Power Co. Ltd.,Power
+PFC,43,Power Finance Corporation Ltd.,Financial Services
+IRCTC,36,Indian Railway Catering And Tourism Corporation Ltd.,Consumer Services
+IRB,36,IRB Infrastructure Developers Ltd.,Construction
+NMDC,33,NMDC Ltd.,Metals & Mining
+LICHSGFIN,30,LIC Housing Finance Ltd.,Financial Services
+HUDCO,26,Housing & Urban Development Corporation Ltd.,Financial Services
+CANBK,24,Canara Bank,Financial Services
+SAIL,23,Steel Authority of India Ltd.,Metals & Mining
+IRFC,22,Indian Railway Finance Corporation Ltd.,Financial Services
+BHEL,21,Bharat Heavy Electricals Ltd.,Capital Goods
+VEDL,20,Vedanta Ltd.,Metals & Mining
+RVNL,20,Rail Vikas Nigam Ltd.,Construction
+NHPC,20,NHPC Ltd.,Power
+PNB,19,Punjab National Bank,Financial Services
+GAIL,18,GAIL (India) Ltd.,Oil Gas & Consumable Fuels
+JIOFIN,18,Jio Financial Services Ltd.,Financial Services
+UNIONBANK,17,Union Bank of India,Financial Services
+EXIDEIND,17,Exide Industries Ltd.,Automobile and Auto Components
+TATATECH,15,Tata Technologies Ltd.,Information Technology
+IOC,15,Indian Oil Corporation Ltd.,Oil Gas & Consumable Fuels
+HDFCAMC,15,HDFC Asset Management Company Ltd.,Financial Services
+MOTHERSON,15,Samvardhana Motherson International Ltd.,Automobile and Auto Components
+HAL,15,Hindustan Aeronautics Ltd.,Capital Goods
+BANKINDIA,15,Bank of India,Financial Services
+DLF,14,DLF Ltd.,Realty
+TATASTEEL,13,Tata Steel Ltd.,Metals & Mining
+BEL,13,Bharat Electronics Ltd.,Capital Goods
+ABB,13,ABB India Ltd.,Capital Goods
+IREDA,13,Indian Renewable Energy Development Agency Ltd.,Financial Services
+BANKBARODA,11,Bank of Baroda,Financial Services
+SBIN,11,State Bank of India,Financial Services
+HINDZINC,11,Hindustan Zinc Ltd.,Metals & Mining
+CGPOWER,11,CG Power and Industrial Solutions Ltd.,Capital Goods
+GODREJPROP,11,Godrej Properties Ltd.,Realty
+MPHASIS,10,MphasiS Ltd.,Information Technology
+NTPC,10,NTPC Ltd.,Power
+OBEROIRLTY,10,Oberoi Realty Ltd.,Realty
+ACC,9,ACC Ltd.,Construction Materials
+JSWENERGY,9,JSW Energy Ltd.,Power
+HINDALCO,9,Hindalco Industries Ltd.,Metals & Mining
+NATIONALUM,8,National Aluminium Co. Ltd.,Metals & Mining
+TECHM,8,Tech Mahindra Ltd.,Information Technology
+LTIM,7,LTIMindtree Ltd.,Information Technology
+ADANIENT,7,Adani Enterprises Ltd.,Metals & Mining
+ADANIENSOL,7,Adani Energy Solutions Ltd.,Power
+COALINDIA,7,Coal India Ltd.,Oil Gas & Consumable Fuels
+AMBUJACEM,6,Ambuja Cements Ltd.,Construction Materials
+ADANIGREEN,6,Adani Green Energy Ltd.,Power
+ADANIPORTS,6,Adani Ports and Special Economic Zone Ltd.,Services
+JINDALSTEL,6,Jindal Steel Ltd.,Metals & Mining
+INFY,6,Infosys Ltd.,Information Technology
+TCS,6,Tata Consultancy Services Ltd.,Information Technology
+WIPRO,6,Wipro Ltd.,Information Technology
+ONGC,6,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels
+MAZDOCK,5,Mazagoan Dock Shipbuilders Ltd.,Capital Goods
+INDIANB,5,Indian Bank,Financial Services
+JSWSTEEL,5,JSW Steel Ltd.,Metals & Mining
+COCHINSHIP,5,Cochin Shipyard Ltd.,Capital Goods
+BDL,5,Bharat Dynamics Ltd.,Capital Goods
+PERSISTENT,5,Persistent Systems Ltd.,Information Technology
+YESBANK,5,Yes Bank Ltd.,Financial Services
+PRESTIGE,5,Prestige Estates Projects Ltd.,Realty
+HCLTECH,5,HCL Technologies Ltd.,Information Technology
+COFORGE,4,Coforge Ltd.,Information Technology
+OFSS,4,Oracle Financial Services Software Ltd.,Information Technology
+SIEMENS,4,Siemens Ltd.,Capital Goods
+LT,4,Larsen & Toubro Ltd.,Construction
+ADANIPOWER,4,Adani Power Ltd.,Power
+ATGL,4,Adani Total Gas Ltd.,Oil Gas & Consumable Fuels
+BPCL,4,Bharat Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels
+LODHA,4,Lodha Developers Ltd.,Realty
+TATAELXSI,4,Tata Elxsi Ltd.,Information Technology
+TVSMOTOR,4,TVS Motor Company Ltd.,Automobile and Auto Components
+SUNPHARMA,3,Sun Pharmaceutical Industries Ltd.,Healthcare
+LICI,3,Life Insurance Corporation of India,Financial Services
+IDFCFIRSTB,3,IDFC First Bank Ltd.,Financial Services
+INDHOTEL,3,Indian Hotels Co. Ltd.,Consumer Services
+LUPIN,3,Lupin Ltd.,Healthcare
+CUMMINSIND,3,Cummins India Ltd.,Capital Goods
+BAJAJ-AUTO,3,Bajaj Auto Ltd.,Automobile and Auto Components
+AUROPHARMA,3,Aurobindo Pharma Ltd.,Healthcare
+BHARATFORG,3,Bharat Forge Ltd.,Automobile and Auto Components
+POWERGRID,3,Power Grid Corporation of India Ltd.,Power
+SOLARINDS,3,Solar Industries India Ltd.,Chemicals
+ABCAPITAL,2,Aditya Birla Capital Ltd.,Financial Services
+GMRAIRPORT,2,GMR Airports Ltd.,Services
+HEROMOTOCO,2,Hero MotoCorp Ltd.,Automobile and Auto Components
+LTF,2,L&T Finance Ltd.,Financial Services
+KPITTECH,2,KPIT Technologies Ltd.,Information Technology
+SHRIRAMFIN,2,Shriram Finance Ltd.,Financial Services
+EICHERMOT,2,Eicher Motors Ltd.,Automobile and Auto Components
+FEDERALBNK,2,Federal Bank Ltd.,Financial Services
+CHOLAFIN,2,Cholamandalam Investment and Finance Company Ltd.,Financial Services
+BAJFINANCE,2,Bajaj Finance Ltd.,Financial Services
+ZYDUSLIFE,2,Zydus Lifesciences Ltd.,Healthcare
+OIL,2,Oil India Ltd.,Oil Gas & Consumable Fuels
+HDFCLIFE,2,HDFC Life Insurance Company Ltd.,Financial Services
+HINDPETRO,2,Hindustan Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels
+TORNTPOWER,1,Torrent Power Ltd.,Power
+ULTRACEMCO,1,UltraTech Cement Ltd.,Construction Materials
+SWIGGY,1,Swiggy Ltd.,Consumer Services
+MOTILALOFS,1,Motilal Oswal Financial Services Ltd.,Financial Services
+BAJAJFINSV,1,Bajaj Finserv Ltd.,Financial Services
+BAJAJHFL,1,Bajaj Housing Finance Ltd.,Financial Services
+CIPLA,1,Cipla Ltd.,Healthcare
+GRASIM,1,Grasim Industries Ltd.,Construction Materials
+ICICIBANK,1,ICICI Bank Ltd.,Financial Services
+IDEA,1,Vodafone Idea Ltd.,Telecommunication
+HDFCBANK,1,HDFC Bank Ltd.,Financial Services
+INDUSTOWER,1,Indus Towers Ltd.,Telecommunication
+M&M,1,Mahindra & Mahindra Ltd.,Automobile and Auto Components
+MARICO,1,Marico Ltd.,Fast Moving Consumer Goods
+KEI,1,KEI Industries Ltd.,Capital Goods
+SBILIFE,1,SBI Life Insurance Company Ltd.,Financial Services
+MFSL,1,Max Financial Services Ltd.,Financial Services
+POLYCAB,1,Polycab India Ltd.,Capital Goods
+SONACOMS,1,Sona BLW Precision Forgings Ltd.,Automobile and Auto Components
+COLPAL,1,Colgate Palmolive (India) Ltd.,Fast Moving Consumer Goods
+ETERNAL,1,Eternal Ltd.,Consumer Services
+DRREDDY,1,Dr. Reddy's Laboratories Ltd.,Healthcare
+BAJAJHLDNG,0,Bajaj Holdings & Investment Ltd.,Financial Services
+APLAPOLLO,0,APL Apollo Tubes Ltd.,Capital Goods
+APOLLOHOSP,0,Apollo Hospitals Enterprise Ltd.,Healthcare
+AXISBANK,0,Axis Bank Ltd.,Financial Services
+AUBANK,0,AU Small Finance Bank Ltd.,Financial Services
+ASTRAL,0,Astral Ltd.,Capital Goods
+ALKEM,0,Alkem Laboratories Ltd.,Healthcare
+BHARTIARTL,0,Bharti Airtel Ltd.,Telecommunication
+BHARTIHEXA,0,Bharti Hexacom Ltd.,Telecommunication
+BIOCON,0,Biocon Ltd.,Healthcare
+360ONE,0,360 ONE WAM Ltd.,Financial Services
+ASHOKLEY,0,Ashok Leyland Ltd.,Capital Goods
+ASIANPAINT,0,Asian Paints Ltd.,Consumer Durables
+BSE,0,BSE Ltd.,Financial Services
+HAVELLS,0,Havells India Ltd.,Consumer Durables
+GODREJCP,0,Godrej Consumer Products Ltd.,Fast Moving Consumer Goods
+GODFRYPHLP,0,Godfrey Phillips India Ltd.,Fast Moving Consumer Goods
+GLENMARK,0,Glenmark Pharmaceuticals Ltd.,Healthcare
+FORTIS,0,Fortis Healthcare Ltd.,Healthcare
+ENRIN,0,Siemens Energy India Ltd.,Capital Goods
+DIXON,0,Dixon Technologies (India) Ltd.,Consumer Durables
+DMART,0,Avenue Supermarts Ltd.,Consumer Services
+DIVISLAB,0,Divi's Laboratories Ltd.,Healthcare
+DABUR,0,Dabur India Ltd.,Fast Moving Consumer Goods
+CONCOR,0,Container Corporation of India Ltd.,Services
+COROMANDEL,0,Coromandel International Ltd.,Chemicals
+BOSCHLTD,0,Bosch Ltd.,Automobile and Auto Components
+BLUESTARCO,0,Blue Star Ltd.,Consumer Durables
+BRITANNIA,0,Britannia Industries Ltd.,Fast Moving Consumer Goods
+NESTLEIND,0,Nestle India Ltd.,Fast Moving Consumer Goods
+IGL,0,Indraprastha Gas Ltd.,Oil Gas & Consumable Fuels
+ICICIGI,0,ICICI Lombard General Insurance Company Ltd.,Financial Services
+HYUNDAI,0,Hyundai Motor India Ltd.,Automobile and Auto Components
+HINDUNILVR,0,Hindustan Unilever Ltd.,Fast Moving Consumer Goods
+MARUTI,0,Maruti Suzuki India Ltd.,Automobile and Auto Components
+MAXHEALTH,0,Max Healthcare Institute Ltd.,Healthcare
+MRF,0,MRF Ltd.,Automobile and Auto Components
+MANKIND,0,Mankind Pharma Ltd.,Healthcare
+KALYANKJIL,0,Kalyan Jewellers India Ltd.,Consumer Durables
+JUBLFOOD,0,Jubilant Foodworks Ltd.,Consumer Services
+M&MFIN,0,Mahindra & Mahindra Financial Services Ltd.,Financial Services
+KOTAKBANK,0,Kotak Mahindra Bank Ltd.,Financial Services
+INDIGO,0,InterGlobe Aviation Ltd.,Services
+INDUSINDBK,0,IndusInd Bank Ltd.,Financial Services
+ITCHOTELS,0,ITC Hotels Ltd.,Consumer Services
+ITC,0,ITC Ltd.,Fast Moving Consumer Goods
+NTPCGREEN,0,NTPC Green Energy Ltd.,Power
+MUTHOOTFIN,0,Muthoot Finance Ltd.,Financial Services
+NAUKRI,0,Info Edge (India) Ltd.,Consumer Services
+SBICARD,0,SBI Cards and Payment Services Ltd.,Financial Services
+POWERINDIA,0,Hitachi Energy India Ltd.,Capital Goods
+SHREECEM,0,Shree Cement Ltd.,Construction Materials
+PREMIERENE,0,Premier Energies Ltd.,Capital Goods
+RELIANCE,0,Reliance Industries Ltd.,Oil Gas & Consumable Fuels
+PAYTM,0,One 97 Communications Ltd.,Financial Services
+PATANJALI,0,Patanjali Foods Ltd.,Fast Moving Consumer Goods
+PAGEIND,0,Page Industries Ltd.,Textiles
+NYKAA,0,FSN E-Commerce Ventures Ltd.,Consumer Services
+PIDILITIND,0,Pidilite Industries Ltd.,Chemicals
+PHOENIXLTD,0,Phoenix Mills Ltd.,Realty
+PIIND,0,PI Industries Ltd.,Chemicals
+POLICYBZR,0,PB Fintech Ltd.,Financial Services
+TMPV,0,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components
+TITAN,0,Titan Company Ltd.,Consumer Durables
+TIINDIA,0,Tube Investments of India Ltd.,Automobile and Auto Components
+SRF,0,SRF Ltd.,Chemicals
+SUZLON,0,Suzlon Energy Ltd.,Capital Goods
+SUPREMEIND,0,Supreme Industries Ltd.,Capital Goods
+TATACOMM,0,Tata Communications Ltd.,Telecommunication
+TATACONSUM,0,Tata Consumer Products Ltd.,Fast Moving Consumer Goods
+UPL,0,UPL Ltd.,Chemicals
+UNITDSPR,0,United Spirits Ltd.,Fast Moving Consumer Goods
+TORNTPHARM,0,Torrent Pharmaceuticals Ltd.,Healthcare
+TRENT,0,Trent Ltd.,Consumer Services
+VOLTAS,0,Voltas Ltd.,Consumer Durables
+VMM,0,Vishal Mega Mart Ltd.,Consumer Services
+VBL,0,Varun Beverages Ltd.,Fast Moving Consumer Goods
+WAAREEENER,0,Waaree Energies Ltd.,Capital Goods

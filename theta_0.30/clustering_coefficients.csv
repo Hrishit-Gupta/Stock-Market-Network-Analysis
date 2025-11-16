@@ -1,0 +1,201 @@
+Symbol,Company_Name,Industry,clustering_coefficient
+360ONE,360 ONE WAM Ltd.,Financial Services,0.36840921001374094
+ABB,ABB India Ltd.,Capital Goods,0.37885366055954084
+ABCAPITAL,Aditya Birla Capital Ltd.,Financial Services,0.32577889551702205
+ACC,ACC Ltd.,Construction Materials,0.3252323669626805
+ADANIENSOL,Adani Energy Solutions Ltd.,Power,0.41004332840354196
+ADANIENT,Adani Enterprises Ltd.,Metals & Mining,0.34945983688046167
+ADANIGREEN,Adani Green Energy Ltd.,Power,0.41876053393391727
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,0.34340847050057793
+ADANIPOWER,Adani Power Ltd.,Power,0.44363673627084793
+ALKEM,Alkem Laboratories Ltd.,Healthcare,0.3486998224966809
+AMBUJACEM,Ambuja Cements Ltd.,Construction Materials,0.37627176373715016
+APLAPOLLO,APL Apollo Tubes Ltd.,Capital Goods,0.33683149008941016
+APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,0.317129548110537
+ASHOKLEY,Ashok Leyland Ltd.,Capital Goods,0.3475733655548848
+ASIANPAINT,Asian Paints Ltd.,Consumer Durables,0.23051996941719577
+ASTRAL,Astral Ltd.,Capital Goods,0.3250085853832196
+ATGL,Adani Total Gas Ltd.,Oil Gas & Consumable Fuels,0.4275091705662919
+AUBANK,AU Small Finance Bank Ltd.,Financial Services,0.3619534653252129
+AUROPHARMA,Aurobindo Pharma Ltd.,Healthcare,0.33289574417444867
+AXISBANK,Axis Bank Ltd.,Financial Services,0.3439338172300925
+BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,0.28214245259131204
+BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,0.2765733357841036
+BAJAJHFL,Bajaj Housing Finance Ltd.,Financial Services,0.34304469064038323
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,Financial Services,0.3083982718399348
+BAJFINANCE,Bajaj Finance Ltd.,Financial Services,0.301652102868447
+BANKBARODA,Bank of Baroda,Financial Services,0.362900504481504
+BANKINDIA,Bank of India,Financial Services,0.38928356261605784
+BDL,Bharat Dynamics Ltd.,Capital Goods,0.42065184065004607
+BEL,Bharat Electronics Ltd.,Capital Goods,0.3711322424612794
+BHARATFORG,Bharat Forge Ltd.,Automobile and Auto Components,0.32467615508032976
+BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,0.18401589258346307
+BHARTIHEXA,Bharti Hexacom Ltd.,Telecommunication,0.0
+BHEL,Bharat Heavy Electricals Ltd.,Capital Goods,0.33527466727873717
+BIOCON,Biocon Ltd.,Healthcare,0.30279930714195263
+BLUESTARCO,Blue Star Ltd.,Consumer Durables,0.325687464468195
+BOSCHLTD,Bosch Ltd.,Automobile and Auto Components,0.35215104013889137
+BPCL,Bharat Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,0.3941552432201262
+BRITANNIA,Britannia Industries Ltd.,Fast Moving Consumer Goods,0.4565145235130951
+BSE,BSE Ltd.,Financial Services,0.40837519988683824
+CANBK,Canara Bank,Financial Services,0.3720625643682878
+CGPOWER,CG Power and Industrial Solutions Ltd.,Capital Goods,0.33863690551280623
+CHOLAFIN,Cholamandalam Investment and Finance Company Ltd.,Financial Services,0.3359485973396427
+CIPLA,Cipla Ltd.,Healthcare,0.34630626623353405
+COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,0.33961193954587343
+COCHINSHIP,Cochin Shipyard Ltd.,Capital Goods,0.40115436415639777
+COFORGE,Coforge Ltd.,Information Technology,0.33284810844321017
+COLPAL,Colgate Palmolive (India) Ltd.,Fast Moving Consumer Goods,0.24370510697285105
+CONCOR,Container Corporation of India Ltd.,Services,0.3773209514153798
+COROMANDEL,Coromandel International Ltd.,Chemicals,0.38266281529649665
+CUMMINSIND,Cummins India Ltd.,Capital Goods,0.3844084884777672
+DABUR,Dabur India Ltd.,Fast Moving Consumer Goods,0.22725119654186263
+DIVISLAB,Divi's Laboratories Ltd.,Healthcare,0.3437442607216847
+DIXON,Dixon Technologies (India) Ltd.,Consumer Durables,0.3273199393715236
+DLF,DLF Ltd.,Realty,0.29076494859724206
+DMART,Avenue Supermarts Ltd.,Consumer Services,0.27129276892707654
+DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,0.35040697361977385
+EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,0.2871985910744254
+ENRIN,Siemens Energy India Ltd.,Capital Goods,0.0
+ETERNAL,Eternal Ltd.,Consumer Services,0.3301608933430054
+EXIDEIND,Exide Industries Ltd.,Automobile and Auto Components,0.29164626284568834
+FEDERALBNK,Federal Bank Ltd.,Financial Services,0.37241987123757647
+FORTIS,Fortis Healthcare Ltd.,Healthcare,0.37472683288445263
+GAIL,GAIL (India) Ltd.,Oil Gas & Consumable Fuels,0.3269989344820298
+GLENMARK,Glenmark Pharmaceuticals Ltd.,Healthcare,0.35569927589992034
+GMRAIRPORT,GMR Airports Ltd.,Services,0.3557144591988332
+GODFRYPHLP,Godfrey Phillips India Ltd.,Fast Moving Consumer Goods,0.0
+GODREJCP,Godrej Consumer Products Ltd.,Fast Moving Consumer Goods,0.4873058383081627
+GODREJPROP,Godrej Properties Ltd.,Realty,0.2833714564109323
+GRASIM,Grasim Industries Ltd.,Construction Materials,0.30827271910275783
+HAL,Hindustan Aeronautics Ltd.,Capital Goods,0.3709858708545226
+HAVELLS,Havells India Ltd.,Consumer Durables,0.29642380926875483
+HCLTECH,HCL Technologies Ltd.,Information Technology,0.3902052414024855
+HDFCAMC,HDFC Asset Management Company Ltd.,Financial Services,0.2814145449291787
+HDFCBANK,HDFC Bank Ltd.,Financial Services,0.33215852180381344
+HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,0.3578353416600777
+HEROMOTOCO,Hero MotoCorp Ltd.,Automobile and Auto Components,0.31765831784314863
+HINDALCO,Hindalco Industries Ltd.,Metals & Mining,0.3676101716769083
+HINDPETRO,Hindustan Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,0.4247476155218657
+HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,0.4851810954129523
+HINDZINC,Hindustan Zinc Ltd.,Metals & Mining,0.34564809592053913
+HUDCO,Housing & Urban Development Corporation Ltd.,Financial Services,0.36064614534300576
+HYUNDAI,Hyundai Motor India Ltd.,Automobile and Auto Components,0.30572025071641407
+ICICIBANK,ICICI Bank Ltd.,Financial Services,0.32290302271487936
+ICICIGI,ICICI Lombard General Insurance Company Ltd.,Financial Services,0.3425803406791413
+IDEA,Vodafone Idea Ltd.,Telecommunication,0.3972348196340134
+IDFCFIRSTB,IDFC First Bank Ltd.,Financial Services,0.3398188727241517
+IGL,Indraprastha Gas Ltd.,Oil Gas & Consumable Fuels,0.3779588821239803
+INDHOTEL,Indian Hotels Co. Ltd.,Consumer Services,0.28416103350128546
+INDIANB,Indian Bank,Financial Services,0.39451650780699277
+INDIGO,InterGlobe Aviation Ltd.,Services,0.34569196934022595
+INDUSINDBK,IndusInd Bank Ltd.,Financial Services,0.0
+INDUSTOWER,Indus Towers Ltd.,Telecommunication,0.35280204208778576
+INFY,Infosys Ltd.,Information Technology,0.36859864021297256
+IOC,Indian Oil Corporation Ltd.,Oil Gas & Consumable Fuels,0.3573384524373546
+IRB,IRB Infrastructure Developers Ltd.,Construction,0.294715880895445
+IRCTC,Indian Railway Catering And Tourism Corporation Ltd.,Consumer Services,0.27556102077245526
+IREDA,Indian Renewable Energy Development Agency Ltd.,Financial Services,0.33898237808355797
+IRFC,Indian Railway Finance Corporation Ltd.,Financial Services,0.3396852676359757
+ITC,ITC Ltd.,Fast Moving Consumer Goods,0.22101705935727947
+ITCHOTELS,ITC Hotels Ltd.,Consumer Services,0.43378019698824116
+JINDALSTEL,Jindal Steel Ltd.,Metals & Mining,0.341245335560209
+JIOFIN,Jio Financial Services Ltd.,Financial Services,0.27988481544725863
+JSWENERGY,JSW Energy Ltd.,Power,0.38654152857287954
+JSWSTEEL,JSW Steel Ltd.,Metals & Mining,0.30948735456323906
+JUBLFOOD,Jubilant Foodworks Ltd.,Consumer Services,0.2817233627812267
+KALYANKJIL,Kalyan Jewellers India Ltd.,Consumer Durables,0.3489658108942302
+KEI,KEI Industries Ltd.,Capital Goods,0.3771370021544778
+KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,0.3651172830082957
+KPITTECH,KPIT Technologies Ltd.,Information Technology,0.31531194330848605
+LICHSGFIN,LIC Housing Finance Ltd.,Financial Services,0.3005084801733399
+LICI,Life Insurance Corporation of India,Financial Services,0.3571859752405048
+LODHA,Lodha Developers Ltd.,Realty,0.2887205793731735
+LT,Larsen & Toubro Ltd.,Construction,0.3247404895001608
+LTF,L&T Finance Ltd.,Financial Services,0.31266292391764
+LTIM,LTIMindtree Ltd.,Information Technology,0.34614197633433136
+LUPIN,Lupin Ltd.,Healthcare,0.34595484159497725
+M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,0.24890900342598354
+M&MFIN,Mahindra & Mahindra Financial Services Ltd.,Financial Services,0.29458083007717073
+MANKIND,Mankind Pharma Ltd.,Healthcare,0.29582095278761966
+MARICO,Marico Ltd.,Fast Moving Consumer Goods,0.23166594420274172
+MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,0.2797620969460513
+MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,0.30325235090272995
+MAZDOCK,Mazagoan Dock Shipbuilders Ltd.,Capital Goods,0.39222679557621215
+MFSL,Max Financial Services Ltd.,Financial Services,0.4018642938669169
+MOTHERSON,Samvardhana Motherson International Ltd.,Automobile and Auto Components,0.3339455015842121
+MOTILALOFS,Motilal Oswal Financial Services Ltd.,Financial Services,0.30432247055366635
+MPHASIS,MphasiS Ltd.,Information Technology,0.2931105246319547
+MRF,MRF Ltd.,Automobile and Auto Components,0.3675188889974524
+MUTHOOTFIN,Muthoot Finance Ltd.,Financial Services,0.3268497065237306
+NATIONALUM,National Aluminium Co. Ltd.,Metals & Mining,0.36789636024424405
+NAUKRI,Info Edge (India) Ltd.,Consumer Services,0.2935270834111551
+NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,0.22478843088989298
+NHPC,NHPC Ltd.,Power,0.34977072704643297
+NMDC,NMDC Ltd.,Metals & Mining,0.3234526746683204
+NTPC,NTPC Ltd.,Power,0.34720720674038735
+NTPCGREEN,NTPC Green Energy Ltd.,Power,0.3819672457932091
+NYKAA,FSN E-Commerce Ventures Ltd.,Consumer Services,0.33496043344308635
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,0.2978575606789633
+OFSS,Oracle Financial Services Software Ltd.,Information Technology,0.3039530114954451
+OIL,Oil India Ltd.,Oil Gas & Consumable Fuels,0.394327537318519
+ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,0.34785080627528325
+PAGEIND,Page Industries Ltd.,Textiles,0.2862146807198992
+PATANJALI,Patanjali Foods Ltd.,Fast Moving Consumer Goods,0.39366605575524233
+PAYTM,One 97 Communications Ltd.,Financial Services,0.3594345878607387
+PERSISTENT,Persistent Systems Ltd.,Information Technology,0.3283490044874837
+PFC,Power Finance Corporation Ltd.,Financial Services,0.3074946181682957
+PHOENIXLTD,Phoenix Mills Ltd.,Realty,0.3175607047957082
+PIDILITIND,Pidilite Industries Ltd.,Chemicals,0.3092263114826861
+PIIND,PI Industries Ltd.,Chemicals,0.3520053072072188
+PNB,Punjab National Bank,Financial Services,0.3606998234686355
+POLICYBZR,PB Fintech Ltd.,Financial Services,0.3139220472792429
+POLYCAB,Polycab India Ltd.,Capital Goods,0.3379151984174609
+POWERGRID,Power Grid Corporation of India Ltd.,Power,0.35347161641938074
+POWERINDIA,Hitachi Energy India Ltd.,Capital Goods,0.42422751777268414
+PREMIERENE,Premier Energies Ltd.,Capital Goods,0.352747156993528
+PRESTIGE,Prestige Estates Projects Ltd.,Realty,0.33368425020295434
+RECLTD,REC Ltd.,Financial Services,0.3112965054873541
+RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,0.298008328274687
+RVNL,Rail Vikas Nigam Ltd.,Construction,0.3524780193466118
+SAIL,Steel Authority of India Ltd.,Metals & Mining,0.33817991006365694
+SBICARD,SBI Cards and Payment Services Ltd.,Financial Services,0.32050571894282637
+SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,0.3641067947102503
+SBIN,State Bank of India,Financial Services,0.36340578686666386
+SHREECEM,Shree Cement Ltd.,Construction Materials,0.36051869053656665
+SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,0.3158708890155902
+SIEMENS,Siemens Ltd.,Capital Goods,0.38453813757357247
+SOLARINDS,Solar Industries India Ltd.,Chemicals,0.3938697863923157
+SONACOMS,Sona BLW Precision Forgings Ltd.,Automobile and Auto Components,0.36723362332930337
+SRF,SRF Ltd.,Chemicals,0.26721351000655835
+SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,0.3465253271937077
+SUPREMEIND,Supreme Industries Ltd.,Capital Goods,0.31791984327886863
+SUZLON,Suzlon Energy Ltd.,Capital Goods,0.3853387885818801
+SWIGGY,Swiggy Ltd.,Consumer Services,0.3006681670672955
+TATACOMM,Tata Communications Ltd.,Telecommunication,0.3612079775117683
+TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,0.20919444930720618
+TATAELXSI,Tata Elxsi Ltd.,Information Technology,0.3031137700545358
+TATAPOWER,Tata Power Co. Ltd.,Power,0.3021361730636532
+TATASTEEL,Tata Steel Ltd.,Metals & Mining,0.31318165314594926
+TATATECH,Tata Technologies Ltd.,Information Technology,0.2969053313256306
+TCS,Tata Consultancy Services Ltd.,Information Technology,0.4202241110260561
+TECHM,Tech Mahindra Ltd.,Information Technology,0.3720669555968295
+TIINDIA,Tube Investments of India Ltd.,Automobile and Auto Components,0.35777502552303225
+TITAN,Titan Company Ltd.,Consumer Durables,0.23293246444959614
+TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,0.0
+TORNTPHARM,Torrent Pharmaceuticals Ltd.,Healthcare,0.3263584419161663
+TORNTPOWER,Torrent Power Ltd.,Power,0.3790199937727455
+TRENT,Trent Ltd.,Consumer Services,0.3369201779539994
+TVSMOTOR,TVS Motor Company Ltd.,Automobile and Auto Components,0.2674539665314727
+ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,0.31585982147463537
+UNIONBANK,Union Bank of India,Financial Services,0.3797773788298485
+UNITDSPR,United Spirits Ltd.,Fast Moving Consumer Goods,0.28768620126738725
+UPL,UPL Ltd.,Chemicals,0.31650767110902567
+VBL,Varun Beverages Ltd.,Fast Moving Consumer Goods,0.3413845194339919
+VEDL,Vedanta Ltd.,Metals & Mining,0.31606965093612827
+VMM,Vishal Mega Mart Ltd.,Consumer Services,0.36121496578861534
+VOLTAS,Voltas Ltd.,Consumer Durables,0.31592374150193864
+WAAREEENER,Waaree Energies Ltd.,Capital Goods,0.4028228142461204
+WIPRO,Wipro Ltd.,Information Technology,0.3746957594922054
+YESBANK,Yes Bank Ltd.,Financial Services,0.3949429411526742
+ZYDUSLIFE,Zydus Lifesciences Ltd.,Healthcare,0.3218168508362871
