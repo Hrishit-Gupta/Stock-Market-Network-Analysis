@@ -167,6 +167,61 @@ for theta in tqdm(thresholds, desc="Building networks"):
     node_df = node_df.sort_values('Degree', ascending=False)
     node_df.to_csv(f'{folder_name}/node_list.csv', index=False)
     
+    # Create network visualization
+    print(f"\n  Creating network visualization for θ = {theta:.2f}...")
+    
+    # Use largest connected component for visualization if disconnected
+    if not nx.is_connected(G):
+        largest_cc = max(nx.connected_components(G), key=len)
+        G_viz = G.subgraph(largest_cc).copy()
+        print(f"    Visualizing largest component ({len(largest_cc)} nodes)")
+    else:
+        G_viz = G
+    
+    # Create figure
+    plt.figure(figsize=(16, 16))
+    
+    # Create layout (spring layout works well for most networks)
+    pos = nx.spring_layout(G_viz, k=1.5, iterations=50, seed=42)
+    
+    # Node sizes based on degree
+    node_degrees = dict(G_viz.degree())
+    node_sizes = [node_degrees[node] * 15 for node in G_viz.nodes()]
+    
+    # Node colors by industry
+    industries = {}
+    for node in G_viz.nodes():
+        ind = company_info[company_info['Symbol'] == node]['Industry'].values
+        industries[node] = ind[0] if len(ind) > 0 else 'Unknown'
+    
+    unique_industries = list(set(industries.values()))
+    color_map = plt.cm.tab20(np.linspace(0, 1, len(unique_industries)))
+    industry_colors = {ind: color_map[i] for i, ind in enumerate(unique_industries)}
+    node_colors = [industry_colors[industries[node]] for node in G_viz.nodes()]
+    
+    # Draw network
+    nx.draw_networkx_edges(G_viz, pos, alpha=0.1, width=0.3, edge_color='gray')
+    nx.draw_networkx_nodes(G_viz, pos, node_size=node_sizes, 
+                          node_color=node_colors, alpha=0.7,
+                          edgecolors='black', linewidths=0.5)
+    
+    # Label only top 15 nodes by degree
+    top_nodes = sorted(node_degrees.items(), key=lambda x: x[1], reverse=True)[:15]
+    top_node_labels = {node: node for node, _ in top_nodes}
+    nx.draw_networkx_labels(G_viz, pos, labels=top_node_labels, 
+                           font_size=7, font_weight='bold')
+    
+    plt.title(f'NIFTY 200 Stock Market Network (θ = {theta:.2f})\n' + 
+              f'Nodes: {G.number_of_nodes()} | Edges: {G.number_of_edges()} | ' +
+              f'Density: {nx.density(G):.3f}',
+              fontsize=14, fontweight='bold')
+    plt.axis('off')
+    plt.tight_layout()
+    plt.savefig(f'{folder_name}/network_visualization.png', 
+                dpi=300, bbox_inches='tight', facecolor='white')
+    plt.close()
+    print(f"    ✓ Visualization saved")
+    
     # Print network stats
     print(f"\n  θ = {theta:.2f}:")
     print(f"    Nodes: {G.number_of_nodes()}, Edges: {G.number_of_edges()}")
